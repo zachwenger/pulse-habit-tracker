@@ -20,10 +20,11 @@ This repo is the showcase and the live build. The source code is private. If you
 
 - **Tells you when it's actually a habit:** a quick trial every two weeks tracks how automatic it feels. Once it sticks, you conquer it and it comes off your list
 - **Weekly gates:** 12 bosses from a goblin to a dragon. Every quest you do is a hit
+- **Ranks worth chasing:** conquer real habits to go from E to S. Each rank unlocks a color, an XP boost, rest days and a bigger emblem
 - **Share cards:** beat a boss and post it. Made on your phone, and it never shows your habit names
 - **You vs last week:** a race against your own score, not strangers
 - **Not into games?** One switch turns it into a plain tracker
-- **Works around real life:** daily or X times a week, and you pick when your day ends
+- **Works around real life:** daily or a set number of days a week, and you pick when your day ends
 - **Four kinds of habits:** once a day, a set number of times a day (3x, 5x, whatever), amount goal (pages, oz, minutes), and one and done
 - **Fits your screen:** rows tighten up on their own so a normal list needs no scrolling
 - **Hard to mess up:** a finished habit locks until midnight, every tap has an undo, and you can reset today
