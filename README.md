@@ -1,0 +1,56 @@
+<div align="center">
+
+# `● PULSE`
+
+**A habit tracker that fits on one screen and gets out of your way.**
+
+[**Try it live →**](https://zachwenger.github.io/pulse-habit-tracker/)
+
+<img src="screenshots/home.jpg" width="300" alt="PULSE home screen with five habits"> &nbsp; <img src="screenshots/add.jpg" width="300" alt="Adding a one-time habit">
+
+</div>
+
+---
+
+I built PULSE because the habit apps I tried were bloated or wanted a subscription. Mine opens fast, works offline, and keeps your data on your phone.
+
+This repo is the showcase and the live build. The source code is private. If you're hiring or just curious, email me and I'll walk you through it.
+
+## What it does
+
+- **Four kinds of habits:** once a day, +1 counter, amount goal (pages, oz, minutes), and one time
+- **Fits your screen:** rows tighten up on their own so a normal list needs no scrolling
+- **Hard to mess up:** a finished habit locks until midnight, every tap has an undo, and you can reset today
+- **A graph for every habit:** streaks, a 30-day trend, best weekdays, and a 12-month grid
+- **Your look:** themes, custom colors, text size, reduced motion, higher contrast
+- **Backup and restore** to a file you own
+
+## How I built it
+
+- Plain HTML, CSS and JavaScript. No framework.
+- Installable web app with a service worker, so it works with no signal and updates itself
+- A release script strips and compresses my source into the build you see here
+
+## Security and privacy
+
+I study cybersecurity, so I treated this like a real target even though it's a small app.
+
+- **No server, no account, no tracking.** Habits live in your browser's storage. The only outside request is Google Fonts.
+- **Strict content security policy:** no remote scripts, no `eval`
+- **User text is escaped** before it reaches the page, to block script injection
+- **Saved data is checked on every load.** Bad entries get repaired or dropped, and sizes are capped
+- **Backups are checked** before a restore can touch anything
+
+Found a security problem? Email `zachwenger.dev@gmail.com` with `[PULSE security]` in the subject.
+
+## Put it on your phone
+
+Open the [live app](https://zachwenger.github.io/pulse-habit-tracker/), tap Share, then **Add to Home Screen**.
+
+---
+
+<div align="center">
+
+Built by [Zach Wenger](https://github.com/zachwenger) · © 2026, all rights reserved
+
+</div>
