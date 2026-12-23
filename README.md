@@ -20,6 +20,7 @@ This repo is the showcase and the live build. The source code is private. If you
 
 - **Tells you when it's actually a habit:** a quick trial every two weeks tracks how automatic it feels. Once it sticks, you conquer it and it comes off your list
 - **Weekly gates:** 12 bosses from a goblin to a dragon. Every quest you do is a hit
+- **Share cards:** beat a boss and post it. Made on your phone, and it never shows your habit names
 - **You vs last week:** a race against your own score, not strangers
 - **Not into games?** One switch turns it into a plain tracker
 - **Works around real life:** daily or X times a week, and you pick when your day ends
