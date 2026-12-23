@@ -12,7 +12,7 @@
 
 ---
 
-I built PULSE because the habit apps I tried were bloated or wanted a subscription. Mine opens fast, works offline, and keeps your data on your phone.
+A lot of habit apps are bloated or want a subscription, so I built my own. It opens fast, works offline, and keeps your data on your phone.
 
 This repo is the showcase and the live build. The source code is private. If you're hiring or just curious, email me and I'll walk you through it.
 
