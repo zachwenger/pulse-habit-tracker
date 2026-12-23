@@ -2,11 +2,11 @@
 
 # `● PULSE`
 
-**The habit tracker that tells you when it's actually a habit.**
+**The hunter habit tracker. Your habits are quests, and you only rank up when one becomes a real habit.**
 
 [**Try it live →**](https://zachwenger.github.io/pulse-habit-tracker/)
 
-<img src="screenshots/home.jpg" width="300" alt="PULSE home screen with a check-in question"> &nbsp; <img src="screenshots/built.jpg" width="300" alt="Habits that graduated off the list">
+<img src="screenshots/home.jpg" width="300" alt="PULSE home screen with a weekly boss and quests"> &nbsp; <img src="screenshots/status.jpg" width="300" alt="Hunter status with the Orc Warlord boss fight">
 
 </div>
 
@@ -18,7 +18,10 @@ This repo is the showcase and the live build. The source code is private. If you
 
 ## What it does
 
-- **Tells you when it's actually a habit:** quick check-ins track how automatic it feels, and a habit that sticks graduates off your list
+- **Tells you when it's actually a habit:** a quick trial every two weeks tracks how automatic it feels. Once it sticks, you conquer it and it comes off your list
+- **Weekly gates:** 12 bosses from a goblin to a dragon. Every quest you do is a hit
+- **You vs last week:** a race against your own score, not strangers
+- **Not into games?** One switch turns it into a plain tracker
 - **Works around real life:** daily or X times a week, and you pick when your day ends
 - **Four kinds of habits:** once a day, +1 counter, amount goal (pages, oz, minutes), and one time
 - **Fits your screen:** rows tighten up on their own so a normal list needs no scrolling
@@ -30,6 +33,7 @@ This repo is the showcase and the live build. The source code is private. If you
 ## How I built it
 
 - Plain HTML, CSS and JavaScript. No framework.
+- The bosses are original art, drawn in code as SVG
 - Installable web app with a service worker, so it works with no signal and updates itself
 - A release script strips and compresses my source into the build you see here
 
