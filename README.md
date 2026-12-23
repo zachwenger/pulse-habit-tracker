@@ -24,7 +24,7 @@ This repo is the showcase and the live build. The source code is private. If you
 - **You vs last week:** a race against your own score, not strangers
 - **Not into games?** One switch turns it into a plain tracker
 - **Works around real life:** daily or X times a week, and you pick when your day ends
-- **Four kinds of habits:** once a day, +1 counter, amount goal (pages, oz, minutes), and one time
+- **Four kinds of habits:** once a day, a set number of times a day (3x, 5x, whatever), amount goal (pages, oz, minutes), and one and done
 - **Fits your screen:** rows tighten up on their own so a normal list needs no scrolling
 - **Hard to mess up:** a finished habit locks until midnight, every tap has an undo, and you can reset today
 - **A graph for every habit:** streaks, a 30-day trend, best weekdays, and a 12-month grid
