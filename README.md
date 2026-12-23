@@ -2,11 +2,11 @@
 
 # `● PULSE`
 
-**A habit tracker that fits on one screen and gets out of your way.**
+**The habit tracker that tells you when it's actually a habit.**
 
 [**Try it live →**](https://zachwenger.github.io/pulse-habit-tracker/)
 
-<img src="screenshots/home.jpg" width="300" alt="PULSE home screen with five habits"> &nbsp; <img src="screenshots/add.jpg" width="300" alt="Adding a one-time habit">
+<img src="screenshots/home.jpg" width="300" alt="PULSE home screen with a check-in question"> &nbsp; <img src="screenshots/built.jpg" width="300" alt="Habits that graduated off the list">
 
 </div>
 
@@ -18,6 +18,8 @@ This repo is the showcase and the live build. The source code is private. If you
 
 ## What it does
 
+- **Tells you when it's actually a habit:** quick check-ins track how automatic it feels, and a habit that sticks graduates off your list
+- **Works around real life:** daily or X times a week, and you pick when your day ends
 - **Four kinds of habits:** once a day, +1 counter, amount goal (pages, oz, minutes), and one time
 - **Fits your screen:** rows tighten up on their own so a normal list needs no scrolling
 - **Hard to mess up:** a finished habit locks until midnight, every tap has an undo, and you can reset today
