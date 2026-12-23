@@ -43,7 +43,8 @@ This repo is the showcase and the live build. The source code is private. If you
 I study cybersecurity, so I treated this like a real target even though it's a small app.
 
 - **No server, no account, no tracking.** Habits live in your browser's storage. The only outside request is Google Fonts.
-- **Strict content security policy:** no remote scripts, no `eval`
+- **Hash-locked scripts:** the browser only runs the exact code I shipped, so injected scripts get blocked
+- **Attack tested:** I fill every saved value with hostile junk and check that nothing runs
 - **User text is escaped** before it reaches the page, to block script injection
 - **Saved data is checked on every load.** Bad entries get repaired or dropped, and sizes are capped
 - **Backups are checked** before a restore can touch anything
